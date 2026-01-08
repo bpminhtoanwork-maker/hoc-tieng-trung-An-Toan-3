@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Học Tiếng Trung Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <div class="topic-selector">
+            <select id="topic-select" onchange="changeTopic()">
+                <option value="travel">✈️ Du lịch (200 từ)</option>
+                <option value="daily">🏠 Đời sống (200 từ)</option>
+                <option value="cooking">🍳 Nấu ăn (200 từ)</option>
+            </select>
+        </div>
+
+        <div class="card" id="main-card">
+            <div class="word-header">
+                <h1 id="hz" onclick="showAnswer()">...</h1>
+                <button id="btn-replay" class="btn-replay hidden" onclick="replayAudio(event)">🔊</button>
+            </div>
+            <div id="details" class="details hidden" onclick="showAnswer()">
+                <p id="py" class="pinyin">...</p>
+                <p id="vn" class="meaning">...</p>
+            </div>
+        </div>
+        
+        <div class="btn-group">
+            <button class="btn-next" onclick="next()">TỪ TIẾP THEO</button>
+            <button class="btn-show" id="main-show-btn" onclick="showAnswer()">XEM ĐÁP ÁN & ĐỌC</button>
+        </div>
+        <div class="counter" id="count">Đã học: 0 từ</div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
